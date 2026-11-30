@@ -5,7 +5,7 @@ Ally Sleep Fix
 
 Sleep/wake fixes for the ROG Xbox Ally X (and other Windows handhelds) without
 installing a full overlay suite. Made for setups that boot into Playnite via
-AnyFSE, but it works with any launcher.
+AnyFSE, but it works with any launcher. For people who don't want to install a full replacement like Winhanced. 
 
 WHAT IT CHANGES
 ---------------
